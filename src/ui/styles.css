@@ -150,7 +150,10 @@ main { max-width: 1240px; margin: 0 auto; padding: 34px 20px 110px; }
 .home-foot { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 24px; padding: 26px 28px; border-radius: var(--r-card); background: var(--tint); }
 .home-foot .choice-options { background: var(--floor); }
 .home-foot p { max-width: 62ch; margin-bottom: 16px; font-size: 15px; }
-.site-foot { background: #14304f; color: #f8fafc; font-size: 14px; }
+/* Na visokim ekranima footer ostaje na dnu prozora. */
+.screen:has(> .site-foot) { display: flex; flex-direction: column; min-height: 100dvh; }
+.screen > .site-head, .screen > .home { width: 100%; }
+.site-foot { margin-top: auto; background: #14304f; color: #f8fafc; font-size: 14px; }
 .site-foot > div { max-width: 1240px; margin: 0 auto; padding: 28px 20px; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 28px; }
 .site-foot a { margin-left: auto; font-weight: 600; text-underline-offset: 3px; }
 
